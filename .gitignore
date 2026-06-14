@@ -24,3 +24,7 @@ TestResults.xml
 
 #data
 data/
+
+00_basics.sql
+01_create_tables.sql
+tests.sql
